@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - الأرصاد الجوية | ترافل سكوب</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" style="background-color: #0056b3;"> <!-- Blue for Weather Service -->
+            <div class="sidebar-brand">
+                Travel Scope <span style="font-size: 0.8rem; color: #add8e6;">Weather Service</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="#" class="active"><span>🌡️</span> تحديث البيانات</a></li>
+                <li><a href="#"><span>🌦️</span> التنبيهات الموسمية</a></li>
+                <li><a href="#"><span>📊</span> تقارير الطقس</a></li>
+                <li><a href="#"><span>🌍</span> خرائط الأقمار الصناعية</a></li>
+                <li style="margin-top: 2rem;"><a href="home.html" style="color: #add8e6;"><span>🏠</span> خروج
+                        للموقع</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- <header class="dashboard-header">
+                <div>
+                    <h1>نظام تحديث بيانات الأرصاد</h1>
+                    <p style="color: var(--text-muted);">تحديث لحظي لحالة الطقس السياحي</p>
+                </div>
+            </header> -->
+
+            <div class="grid" style="grid-template-columns: 1fr 2fr; gap: 2rem;">
+                <!-- Update Form -->
+                <div class="card card-body">
+                    <h3>تحديث بيانات منطقة</h3>
+                    <form style="margin-top: 1.5rem;">
+                        <div class="form-group">
+                            <label>اختر المنطقة</label>
+                            <select>
+                                <option>المنطقة الوسطى</option>
+                                <option>المنطقة الغربية</option>
+                                <option>المنطقة الشرقية</option>
+                                <option>المنطقة الجنوبية</option>
+                                <option>المنطقة الشمالية</option>
+                            </select>
+                        </div>
+                        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label>درجة الحرارة (°C)</label>
+                                <input type="number" value="25">
+                            </div>
+                            <div class="form-group">
+                                <label>سرعة الرياح (كم/س)</label>
+                                <input type="number" value="15">
+                            </div>
+                        </div>
+                        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label>الرطوبة (%)</label>
+                                <input type="number" value="40">
+                            </div>
+                            <div class="form-group">
+                                <label>الأمطار (ملم)</label>
+                                <input type="number" value="0">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>مؤشر الحالة الجوية</label>
+                            <select>
+                                <option>صحو</option>
+                                <option>غائم جزئياً</option>
+                                <option>ممطر</option>
+                                <option>عواصف</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary"
+                            style="background-color: #0056b3; width: 100%;">تحديث البيانات الآن</button>
+                    </form>
+                </div>
+
+                <!-- Weather Reports Table -->
+                <div class="card">
+                    <div class="card-body">
+                        <h3>تقارير المناطق الحالية</h3>
+                    </div>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>المنطقة</th>
+                                    <th>الحرارة</th>
+                                    <th>الرياح</th>
+                                    <th>الأمطار</th>
+                                    <th>آخر تحديث</th>
+                                    <th>الحالة</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>أبها</td>
+                                    <td>18°C</td>
+                                    <td>12 كم/س</td>
+                                    <td>2 ملم</td>
+                                    <td>منذ 5 د</td>
+                                    <td><span class="badge badge-medium">غائم</span></td>
+                                </tr>
+                                <tr>
+                                    <td>الرياض</td>
+                                    <td>28°C</td>
+                                    <td>10 كم/س</td>
+                                    <td>0 ملم</td>
+                                    <td>منذ 15 د</td>
+                                    <td><span class="badge badge-safe">صحو</span></td>
+                                </tr>
+                                <tr>
+                                    <td>جدة</td>
+                                    <td>30°C</td>
+                                    <td>20 كم/س</td>
+                                    <td>0 ملم</td>
+                                    <td>منذ 10 د</td>
+                                    <td><span class="badge badge-safe">صحو</span></td>
+                                </tr>
+                                <tr>
+                                    <td>تبوك</td>
+                                    <td>12°C</td>
+                                    <td>8 كم/س</td>
+                                    <td>0 ملم</td>
+                                    <td>منذ 30 د</td>
+                                    <td><span class="badge badge-safe">بارد</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Seasonal Alerts Management -->
+            <div class="card card-body" style="margin-top: 2rem;">
+                <h3>إدارة التنبيهات الموسمية</h3>
+                <div class="grid" style="grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem;">
+                    <div class="weather-info-box" style="border: 2px solid var(--secondary-color);">
+                        <strong>موسم الأمطار</strong>
+                        <p style="font-size: 0.8rem; margin: 0.5rem 0;">فعّال حتى نهاية أبريل</p>
+                        <button class="btn btn-outline" style="font-size: 0.7rem; padding: 0.3rem;">تعديل المدة</button>
+                    </div>
+                    <div class="weather-info-box">
+                        <strong>موسم الضباب</strong>
+                        <p style="font-size: 0.8rem; margin: 0.5rem 0;">غير نشط حالياً</p>
+                        <button class="btn btn-outline" style="font-size: 0.7rem; padding: 0.3rem;">تفعيل
+                            الموسم</button>
+                    </div>
+                    <div class="weather-info-box">
+                        <strong>موسم الغبار</strong>
+                        <p style="font-size: 0.8rem; margin: 0.5rem 0;">يبدأ في مايو</p>
+                        <button class="btn btn-outline" style="font-size: 0.7rem; padding: 0.3rem;">جدولة
+                            التنبيه</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

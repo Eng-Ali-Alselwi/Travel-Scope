@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - الدفاع المدني | ترافل سكوب</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" style="background-color: #990000;"> <!-- Darker red for CD -->
+            <div class="sidebar-brand">
+                Travel Scope <span style="font-size: 0.8rem; color: #ffcc00;">Civil Defense</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="#" class="active"><span>📢</span> إصدار تحذير</a></li>
+                <li><a href="#"><span>📑</span> سجل التحذيرات</a></li>
+                <li><a href="#"><span>🔄</span> تحديث الحالات</a></li>
+                <li><a href="#"><span>🗺️</span> خارطة المخاطر</a></li>
+                <li style="margin-top: 2rem;"><a href="home.html" style="color: #ffcc00;"><span>🏠</span> خروج
+                        للموقع</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- <header class="dashboard-header">
+                <div>
+                    <h1>نظام بلاغات الدفاع المدني</h1>
+                    <p style="color: var(--text-muted);">مركز العمليات والتحكم</p>
+                </div>
+            </header> -->
+
+            <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 2rem;">
+                <!-- Issue Warning Form -->
+                <div class="card card-body">
+                    <h3>إصدار تحذير جديد</h3>
+                    <form style="margin-top: 1.5rem;">
+                        <div class="form-group">
+                            <label>عنوان التحذير</label>
+                            <input type="text" placeholder="مثلاً: تنبيه من سيول منقولة">
+                        </div>
+                        <div class="form-group">
+                            <label>المنطقة المتأثرة</label>
+                            <select>
+                                <option>جازان</option>
+                                <option>عسير</option>
+                                <option>الباحة</option>
+                                <option>مكة المكرمة</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>مستوى الخطورة</label>
+                            <select>
+                                <option style="color: var(--high-risk-color); font-weight: bold;">عالي جداً (أحمر)
+                                </option>
+                                <option style="color: var(--medium-risk-color); font-weight: bold;">متوسط (برتقالي)
+                                </option>
+                                <option style="color: var(--secondary-color); font-weight: bold;">تنبيه (أصفر)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>التفاصيل والإجراءات الوقائية</label>
+                            <textarea rows="4" placeholder="اكتب تعليمات السلامة هنا..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="background-color: #cc0000; width: 100%;">بث
+                            التحذير فوراً</button>
+                    </form>
+                </div>
+
+                <!-- Active Warnings Status -->
+                <div>
+                    <h3 style="margin-bottom: 1.5rem;">حالات التحذير النشطة</h3>
+                    <div class="alert-card high">
+                        <strong>بث نشط:</strong> خطر سيول في بيشة
+                        <p style="font-size: 0.8rem; margin-top: 0.5rem;">تم الإرسال لـ 15,200 مستخدم في المنطقة.</p>
+                        <div style="margin-top: 1rem;">
+                            <button class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.8rem;">تحديث
+                                الحالة</button>
+                            <button class="btn btn-outline"
+                                style="padding: 0.4rem 1rem; font-size: 0.8rem; color: var(--safe-color); border-color: var(--safe-color);">إنهاء
+                                التحذير</button>
+                        </div>
+                    </div>
+
+                    <div class="alert-card medium">
+                        <strong>بث نشط:</strong> عواصف رملية - طريق الهجرة
+                        <p style="font-size: 0.8rem; margin-top: 0.5rem;">تأثير متوسط على الرؤية.</p>
+                        <div style="margin-top: 1rem;">
+                            <button class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.8rem;">تحديث
+                                الحالة</button>
+                            <button class="btn btn-outline"
+                                style="padding: 0.4rem 1rem; font-size: 0.8rem; color: var(--safe-color); border-color: var(--safe-color);">إنهاء
+                                التحذير</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Warnings Table -->
+            <div class="card" style="margin-top: 2rem;">
+                <div class="card-body">
+                    <h3>سجل التحذيرات الأخيرة</h3>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>المعرف</th>
+                                <th>العنوان</th>
+                                <th>التاريخ</th>
+                                <th>المنطقة</th>
+                                <th>الحالة الحالية</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>CD-8821</td>
+                                <td>عواصف رعدية</td>
+                                <td>2024-02-20</td>
+                                <td>الطائف</td>
+                                <td><span style="color: var(--text-muted);">انتهى</span></td>
+                            </tr>
+                            <tr>
+                                <td>CD-8822</td>
+                                <td>سيول منقولة</td>
+                                <td>2024-02-21</td>
+                                <td>جازان</td>
+                                <td><span style="color: var(--high-risk-color); font-weight: bold;">نشط حالياً</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معلومات الطقس والمخاطر الموسمية | ترافل سكوب</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="home.html" class="logo">
+                    <span>Travel</span> Scope
+                </a>
+
+                <input type="checkbox" id="menu-toggle">
+                <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+                <ul class="nav-links">
+                    <li><a href="home.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن المشروع</a></li>
+                    <li><a href="hotels.html">الفنادق</a></li>
+                    <li><a href="risks.html">سجل المخاطر</a></li>
+                    <li><a href="weather.html" class="active">الطقس</a></li>
+                    <li><a href="warnings.html">تحذيرات الدفاع المدني</a></li>
+                    <li><a href="login.html" class="btn btn-outline">دخول</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section-padding">
+        <h1 style="margin-bottom: 2rem;">مرصد الطقس السياحي</h1>
+
+        <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+            <!-- Weather Card Region 1 -->
+            <div class="card card-body">
+                <h3>مكة المكرمة</h3>
+                <div class="weather-grid" style="margin: 1.5rem 0;">
+                    <div class="weather-info-box">
+                        <span class="weather-val">32°C</span>
+                        <span>حرارة</span>
+                    </div>
+                    <div class="weather-info-box">
+                        <span class="weather-val">15 كم</span>
+                        <span>رياح</span>
+                    </div>
+                </div>
+                <div class="alert-card safe">
+                    مؤشر المخاطر الجوية: مستقر
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 1rem; color: var(--text-muted);">تحديث: منذ 10 دقائق</p>
+            </div>
+
+            <!-- Weather Card Region 2 -->
+            <div class="card card-body">
+                <h3>جازان (المرتفعات)</h3>
+                <div class="weather-grid" style="margin: 1.5rem 0;">
+                    <div class="weather-info-box">
+                        <span class="weather-val">22°C</span>
+                        <span>حرارة</span>
+                    </div>
+                    <div class="weather-info-box">
+                        <span class="weather-val">45 كم</span>
+                        <span>رياح</span>
+                    </div>
+                </div>
+                <div class="alert-card medium">
+                    تنبيه: أمطار رعدية غزيرة متوقعة
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 1rem; color: var(--text-muted);">تحديث: منذ 5 دقائق</p>
+            </div>
+
+            <!-- Weather Card Region 3 -->
+            <div class="card card-body">
+                <h3>تبوك</h3>
+                <div class="weather-grid" style="margin: 1.5rem 0;">
+                    <div class="weather-info-box">
+                        <span class="weather-val">12°C</span>
+                        <span>حرارة</span>
+                    </div>
+                    <div class="weather-info-box">
+                        <span class="weather-val">8 كم</span>
+                        <span>رياح</span>
+                    </div>
+                </div>
+                <div class="alert-card safe">
+                    مؤشر المخاطر الجوية: بارد ومستقر
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 1rem; color: var(--text-muted);">تحديث: منذ 30 دقيقة</p>
+            </div>
+
+            <!-- Weather Card Region 4 -->
+            <div class="card card-body">
+                <h3>الدمام والشرقية</h3>
+                <div class="weather-grid" style="margin: 1.5rem 0;">
+                    <div class="weather-info-box">
+                        <span class="weather-val">28°C</span>
+                        <span>حرارة</span>
+                    </div>
+                    <div class="weather-info-box">
+                        <span class="weather-val">30 كم</span>
+                        <span>رياح</span>
+                    </div>
+                </div>
+                <div class="alert-card medium">
+                    تنبيه: ضباب كثيف غداً صباحاً
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 1rem; color: var(--text-muted);">تحديث: منذ 15 دقيقة</p>
+            </div>
+        </div>
+
+        <section style="margin-top: 4rem;">
+            <h2>تقرير الموسم الحالي: الربيع</h2>
+            <div class="card card-body"
+                style="background-color: #f8f9fa; border-right: 5px solid var(--secondary-color);">
+                <p>يتميز موسم الربيع في المملكة بتقلبات جوية سريعة، خاصة في المناطق المرتفعة والوسطى. ننصح المسافرين
+                    بالتحقق من "ترافل سكوب" يومياً قبل تخطيط الأنشطة الخارجية، خاصة في مناطق مجاري الأودية التي قد تشهد
+                    سيولاً منقولة نتيجة أمطار في مناطق بعيدة.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2024 ترافل سكوب - منصة سلامة السفر</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

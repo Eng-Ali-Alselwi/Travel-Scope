@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة تحكم المسؤول | ترافل سكوب</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                Travel Scope <span style="font-size: 0.8rem; color: var(--accent-color);">Admin</span>
+            </div>
+            <ul class="sidebar-menu align-items-center">
+                <li><a href="#" class="active"><span>📊</span> نظرة عامة</a></li>
+                <li><a href="#"><span>🏨</span> إدارة الفنادق</a></li>
+                <li><a href="#"><span>🌋</span> إدارة مناطق المخاطر</a></li>
+                <li><a href="#"><span>🔔</span> التنبيهات الموسمية</a></li>
+                <li><a href="#"><span>⚠️</span> تحذيرات الدفاع المدني</a></li>
+                <li><a href="#"><span>👥</span> إدارة المستخدمين</a></li>
+                <li><a href="#"><span>⚙️</span> الإعدادات</a></li>
+                <li style="margin-top: 2rem;"><a href="home.html" style="color: #ff8c00;"><span>🏠</span> العودة
+                        للموقع</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="dashboard-header">
+                <div>
+                    <h1>لوحة التحكم العامة</h1>
+                    <p style="color: var(--text-muted);">أهلاً بك مجدداً، مدير النظام</p>
+                </div>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div style="text-align: left;">
+                        <!-- <span style="display: block; font-weight: bold;">أحمد محمد</span> -->
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">مسؤول النظام</span>
+                    </div>
+                    <div style="width: 45px; height: 45px; border-radius: 50%; background: #ccc;"></div>
+                </div>
+            </header>
+
+            <!-- Statistics Cards -->
+            <div class="grid" style="grid-template-columns: repeat(4, 1fr); margin-bottom: 2rem;">
+                <div class="card card-body" style="border-right: 4px solid var(--secondary-color);">
+                    <span style="color: var(--text-muted); font-size: 0.9rem;">إجمالي الفنادق</span>
+                    <h2 style="margin: 0.5rem 0;">1,452</h2>
+                    <span style="color: var(--safe-color); font-size: 0.8rem;">↑ 12% هذا الشهر</span>
+                </div>
+                <div class="card card-body" style="border-right: 4px solid var(--high-risk-color);">
+                    <span style="color: var(--text-muted); font-size: 0.9rem;">تنبيهات نشطة</span>
+                    <h2 style="margin: 0.5rem 0;">28</h2>
+                    <span style="color: var(--high-risk-color); font-size: 0.8rem;">تتطلب متابعة فورية</span>
+                </div>
+                <div class="card card-body" style="border-right: 4px solid var(--accent-color);">
+                    <span style="color: var(--text-muted); font-size: 0.9rem;">المستخدمين النشطين</span>
+                    <h2 style="margin: 0.5rem 0;">45.2K</h2>
+                    <span style="color: var(--safe-color); font-size: 0.8rem;">متصلون الآن: 890</span>
+                </div>
+                <div class="card card-body" style="border-right: 4px solid var(--medium-risk-color);">
+                    <span style="color: var(--text-muted); font-size: 0.9rem;">بلاغات المخاطر</span>
+                    <h2 style="margin: 0.5rem 0;">156</h2>
+                    <span style="color: var(--text-muted); font-size: 0.8rem;">تمت معالجة 140</span>
+                </div>
+            </div>
+
+            <!-- Management Table -->
+            <div class="card">
+                <div class="card-body" style="display: flex; justify-content: space-between; align-items: center;">
+                    <h3>آخر الفنادق المضافة</h3>
+                    <button class="btn btn-primary">+ إضافة فندق جديد</button>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>اسم الفندق</th>
+                                <th>الموقع</th>
+                                <th>التصنيف الجغرافي</th>
+                                <th>حالة الأمان</th>
+                                <th>آخر تحديث</th>
+                                <th>الإجراءات</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>فندق جراند بلازا</td>
+                                <td>أبها</td>
+                                <td>جبلية</td>
+                                <td><span class="badge badge-safe">آمن</span></td>
+                                <td>منذ ساعتين</td>
+                                <td>
+                                    <button
+                                        style="border:none; background:none; color: var(--secondary-color); font-weight: bold; cursor: pointer;">تعديل</button>
+                                    |
+                                    <button
+                                        style="border:none; background:none; color: var(--high-risk-color); font-weight: bold; cursor: pointer;">حذف</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>منتجع رمال الشرق</td>
+                                <td>الخبر</td>
+                                <td>ساحلية</td>
+                                <td><span class="badge badge-medium">تنبيه</span></td>
+                                <td>منذ 5 ساعات</td>
+                                <td>
+                                    <button
+                                        style="border:none; background:none; color: var(--secondary-color); font-weight: bold; cursor: pointer;">تعديل</button>
+                                    |
+                                    <button
+                                        style="border:none; background:none; color: var(--high-risk-color); font-weight: bold; cursor: pointer;">حذف</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>نزل الوادي العريق</td>
+                                <td>العلا</td>
+                                <td>أودية</td>
+                                <td><span class="badge badge-high">خطر</span></td>
+                                <td>منذ 10 دقائق</td>
+                                <td>
+                                    <button
+                                        style="border:none; background:none; color: var(--secondary-color); font-weight: bold; cursor: pointer;">تعديل</button>
+                                    |
+                                    <button
+                                        style="border:none; background:none; color: var(--high-risk-color); font-weight: bold; cursor: pointer;">حذف</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

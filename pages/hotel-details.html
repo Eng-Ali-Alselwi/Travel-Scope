@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل الفندق | ترافل سكوب</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="home.html" class="logo">
+                    <span>Travel</span> Scope
+                </a>
+
+                <input type="checkbox" id="menu-toggle">
+                <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+                <ul class="nav-links">
+                    <li><a href="home.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن المشروع</a></li>
+                    <li><a href="hotels.html" class="active">الفنادق</a></li>
+                    <li><a href="risks.html">سجل المخاطر</a></li>
+                    <li><a href="weather.html">الطقس</a></li>
+                    <li><a href="warnings.html">تحذيرات الدفاع المدني</a></li>
+                    <li><a href="login.html" class="btn btn-outline">دخول</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section-padding">
+        <div class="grid" style="grid-template-columns: 2fr 1fr;">
+            <!-- Main Details -->
+            <div>
+                <div class="card" style="margin-bottom: 2rem;">
+                    <div class="card-img"
+                        style="height: 400px; background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');">
+                    </div>
+                    <div class="card-body">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                            <h1>فندق قمة الجبل</h1>
+                            <span class="badge badge-safe" style="font-size: 1.2rem; padding: 0.5rem 1rem;">تصنيف
+                                الأمان: A+</span>
+                        </div>
+                        <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 1.5rem;">يقع فندق قمة
+                            الجبل على ارتفاع 2200 متر فوق سطح البحر، ويوفر إطلالات خلابة على جبال عسير. تم تقييم هذا
+                            الفندق بصفته منشأة آمنة للغاية ضد مخاطر السيول نظراً لموقعه الجغرافي المرتفع بعيداً عن مجاري
+                            الأودية.</p>
+
+                        <div style="margin-top: 2rem;">
+                            <h3>التصنيف الجغرافي</h3>
+                            <div class="grid" style="grid-template-columns: repeat(2, 1fr); gap: 1rem;">
+                                <div class="weather-info-box">
+                                    <span style="display: block; font-weight: bold;">نوع التضاريس</span>
+                                    <span>جبلية وعرة</span>
+                                </div>
+                                <div class="weather-info-box">
+                                    <span style="display: block; font-weight: bold;">الارتفاع</span>
+                                    <span>2200 متر</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 2rem;">
+                            <h3>مؤشرات المخاطر</h3>
+                            <div class="alert-card safe">
+                                <strong>خطر السيول:</strong> منخفض جداً (موقع مرتفع)
+                            </div>
+                            <div class="alert-card medium">
+                                <strong>خطر الصواعق:</strong> متوسط (يتطلب الالتزام بتعليمات الفندق أثناء العواصف)
+                            </div>
+                            <div class="alert-card safe">
+                                <strong>خطر الانهيارات:</strong> منخفض (تم تأمين المنحدرات المحيطة)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-body">
+                    <h3>تنبيهات الدفاع المدني الحالية</h3>
+                    <div class="alert-card safe">
+                        <strong>لا توجد بلاغات نشطة:</strong> المنطقة حالياً خارج نطاق التحذيرات الطارئة.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar Info -->
+            <aside>
+                <div class="card card-body" style="margin-bottom: 2rem;">
+                    <h3>معلومات الطقس اللحظية</h3>
+                    <div class="weather-info-box" style="margin-bottom: 1rem;">
+                        <span class="weather-val">18°C</span>
+                        <span>درجة الحرارة</span>
+                    </div>
+                    <div class="weather-info-box" style="margin-bottom: 1rem;">
+                        <span class="weather-val">12 كم/س</span>
+                        <span>سرعة الرياح</span>
+                    </div>
+                    <div class="weather-info-box">
+                        <span class="weather-val">0 ملم</span>
+                        <span>مستوى الأمطار</span>
+                    </div>
+                </div>
+
+                <div class="card card-body" style="margin-bottom: 2rem;">
+                    <h3>خريطة الموقع (Mockup)</h3>
+                    <div
+                        style="width: 100%; height: 250px; background: #e0e0e0; display: flex; align-items: center; justify-content: center; border-radius: 8px;">
+                        <p style="text-align: center; color: #777;">خريطة تفاعلية توضح المسارات الآمنة ونقاط التجمع في
+                            حالات الطوارئ</p>
+                    </div>
+                </div>
+
+                <div class="card card-body">
+                    <h3>تحميل دليل السلامة</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;">احصل على نسخة PDF من تعليمات السلامة الخاصة بهذا
+                        الموقع.</p>
+                    <button class="btn btn-secondary" style="width: 100%;">تحميل الدليل</button>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2024 ترافل سكوب - منصة سلامة السفر</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
